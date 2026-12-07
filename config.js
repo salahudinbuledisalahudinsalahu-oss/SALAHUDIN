@@ -31,7 +31,7 @@ MENU_IMAGE_URL: process.env.MENU_IMAGE_URL || "https://url.bwmxmd.online/Adams.w
 // add custom menu and mention reply image url
 PREFIX: process.env.PREFIX || ".",
 // add your prifix for bot   
-BOT_NAME: process.env.BOT_NAME || "ADEEL-MD",
+BOT_NAME: process.env.BOT_NAME || "ᏕᎪ ᏦᏂᎪᏁ",
 // add bot namw here for menu
 STICKER_NAME: process.env.STICKER_NAME || "ADEEL-MD",
 // type sticker pack name 
@@ -45,7 +45,7 @@ OWNER_NUMBER: process.env.OWNER_NUMBER || "92140799766",
 // add your bot owner number
 OWNER_NAME: process.env.OWNER_NAME || "*ADEEL-MD Official*",
 // add bot owner name
-DESCRIPTION: process.env.DESCRIPTION || "*© PAWERAD BY ADEEL ABBASI Official ❣️*",
+DESCRIPTION: process.env.DESCRIPTION: process.env.DESCRIPTION || "*© POWERED BY SA KHAN ❤️*", Official ❣️*",
 // add bot owner name    
 ALIVE_IMG: process.env.ALIVE_IMG || "https://url.bwmxmd.online/Adams.wxwec28p.jpg",
 // add img for alive msg
